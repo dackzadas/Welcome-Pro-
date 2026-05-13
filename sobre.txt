@@ -1,0 +1,13 @@
+🤖 Um bot de automação para recepção de novos membros, focado em personalização e engajamento visual. Em vez de apenas texto, o bot gera dinamicamente uma imagem de boas-vindas única para cada usuário que entra no servidor.
+
+🚀 Funcionalidades:
+Dynamic Image Generation: Captura o avatar, o nome e a contagem de membros para criar um card de boas-vindas em tempo real.
+
+Custom Backgrounds: Suporte para diferentes temas de fundo baseados no servidor.
+
+Auto-Role: Atribuição automática de cargos iniciais após a entrada.
+
+🛠️ Tecnologias Sugeridas:
+Linguagem: Node.js ou Python.
+
+Libs Principais: Discord.js / Discord.py, Canvas (Node) ou Pillow (Python).
